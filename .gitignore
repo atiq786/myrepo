@@ -1,0 +1,11 @@
+# Ignore Python virtual environment
+venv/
+
+# Ignore Python bytecode
+__pycache__/
+
+# Ignore environment variables
+.env
+
+# MacOS-specific system files
+.DS_Store
